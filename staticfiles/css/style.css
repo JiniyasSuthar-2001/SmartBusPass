@@ -1,0 +1,190 @@
+/* ============================
+   GENERAL BODY & LAYOUT
+=============================== */
+body {
+    background-color: #f8f9fa; /* Light gray background */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+/* ============================
+   CARD STYLING
+=============================== */
+.card {
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/* ============================
+   NAVBAR
+=============================== */
+.navbar {
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* ============================
+   BUTTONS
+=============================== */
+.btn {
+    border-radius: 8px;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border: none;
+}
+
+.btn-success {
+    background-color: #198754;
+    border: none;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border: none;
+}
+
+/* ============================
+   TABLE STYLING
+=============================== */
+.table img {
+    border-radius: 5px;
+}
+
+.table th, .table td {
+    vertical-align: middle !important;
+}
+
+/* ============================
+   FORM STYLING
+=============================== */
+input.form-control, select.form-control {
+    border-radius: 8px;
+    padding: 10px;
+}
+
+label.form-label {
+    font-weight: 500;
+}
+
+/* ============================
+   HEADINGS
+=============================== */
+h2, h3, h4 {
+    font-weight: 600;
+}
+
+/* ==============================
+   MOBILE RESPONSIVE CARDS
+=============================== */
+@media (max-width: 768px) {
+    .card {
+        margin: 10px 0;
+        padding: 15px;
+    }
+
+    .navbar .btn {
+        font-size: 0.9rem;
+        padding: 6px 10px;
+    }
+}
+
+/* ==============================
+   EXPIRED PASS HIGHLIGHT
+=============================== */
+.text-expired {
+    color: #dc3545 !important; /* Red */
+    font-weight: bold;
+}
+
+.text-valid {
+    color: #198754 !important; /* Green */
+    font-weight: bold;
+}
+
+/* ==============================
+   ANIMATIONS
+=============================== */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.card {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+#qr-result span {
+    transition: all 0.3s ease;
+}
+/* ==============================
+   CARD SHADOWS & ANIMATIONS
+=============================== */
+.card {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* ==============================
+   BALANCE HIGHLIGHT
+=============================== */
+.balance-low {
+    color: #dc3545; /* red for low balance */
+    font-weight: bold;
+}
+
+.balance-ok {
+    color: #198754; /* green for sufficient balance */
+    font-weight: bold;
+}
+
+/* ==============================
+   EXPIRED PASS
+=============================== */
+.text-expired {
+    color: #dc3545 !important; 
+    font-weight: bold;
+}
+
+.text-valid {
+    color: #198754 !important; 
+    font-weight: bold;
+}
+
+/* ==============================
+   ANIMATIONS
+=============================== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.card, table {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+=============================== */
+@media (max-width: 768px) {
+    .card { margin: 10px 0; padding: 15px; }
+    .navbar .btn { font-size: 0.9rem; padding: 6px 10px; }
+}
+
